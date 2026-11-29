@@ -1,0 +1,22 @@
+RAJE ABHILASH
+AI & Full-Stack Software Engineer
+
+PROFILE
+Software engineer focused on AI-powered products and full-stack systems. Interested in building dependable LLM workflows, useful developer tools, and clear interfaces.
+
+SELECTED PROJECTS
+
+Examenia — AI-powered MCQ challenge generator
+Configurable topic-based quiz generation with answer feedback and persistent challenge history.
+Documented stack: React, FastAPI, PostgreSQL, Clerk, LLM integration.
+Source: https://github.com/rajeabhilash/Examenia
+
+BankMCP — Banking MCP server directory
+A curated starting point for discovering banking-focused Model Context Protocol servers.
+Source: https://github.com/rajeabhilash/BankMCP
+
+TECHNOLOGIES
+Python · FastAPI · React · JavaScript · PostgreSQL · Vite · MCP · GitHub Pages
+
+GITHUB
+https://github.com/rajeabhilash

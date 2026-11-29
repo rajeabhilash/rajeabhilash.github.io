@@ -4,6 +4,15 @@
 bower_components
 node_modules
 
+# Build and test output
+dist/
+coverage/
+
 # Generated files
 .psci
 output
+
+# Local environment variables
+.env
+.env.*
+!.env.example
